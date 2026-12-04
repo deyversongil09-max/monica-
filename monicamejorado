@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PraxisUNERMB - UNERMB · FASE III</title>
+    <!-- Incluyendo Tailwind CSS desde CDN para pruebas rápidas -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        clifford: '#da373d',
+                        navy: '#0F172A', // Azul marino del documento
+                        blue: '#1E3A8A',  // Azul secundario
+                        emerald: '#10B981', // Verde del dictamen
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Fuentes institucionales (Inter) */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50 flex h-screen overflow-hidden">
+
+    <!-- BARRA LATERAL (Sidebar) -->
+    <aside class="w-64 bg-navy text-gray-100 flex flex-col p-5 space-y-10 shadow-xl">
+        <!-- Logo -->
+        <div class="flex items-center space-x-3">
+            <div class="w-10 h-10 bg-emerald rounded-full flex items-center justify-center font-bold text-navy">U</div>
+            <span class="text-lg font-bold">UNERMB<br><span class="text-xs font-light">FASE III</span></span>
+        </div>
+        <!-- Navegación -->
+        <nav class="flex-grow space-y-4">
+            <a href="#" class="block py-2.5 px-4 rounded transition duration-200 hover:bg-blue hover:text-white">🏠 Inicio</a>
+            <a href="#" class="block py-2.5 px-4 rounded transition duration-200 hover:bg-blue hover:text-white bg-blue shadow-md">📊 Dashboard General</a>
+            <a href="#" class="block py-2.5 px-4 rounded transition duration-200 hover:bg-blue hover:text-white">📋 Propuesta Única</a>
+            <a href="#" class="block py-2.5 px-4 rounded transition duration-200 hover:bg-blue hover:text-white">✅ MVP v2.0</a>
+            <a href="#" class="block py-2.5 px-4 rounded transition duration-200 hover:bg-blue hover:text-white">👨‍💼 Secciones Personal</a>
+        </nav>
+        <!-- Footer Sidebar -->
+        <div class="text-xs text-gray-400 space-y-1">
+            <p>Especificación Técnica</p>
+            <p class="text-emerald font-medium">Arquitectura SPA (HTML5, CSS3, JS)</p>
+            <p>Motor de Reglas determinista</p>
+        </div>
+    </aside>
+
+    <!-- CONTENIDO PRINCIPAL (Main Area) -->
+    <main class="flex-1 p-8 overflow-y-auto">
+        <!-- Cabecera -->
+        <header class="flex justify-between items-center mb-10 pb-5 border-b border-gray-200">
+            <h1 class="text-3xl font-extrabold text-navy">Plataforma de Gestión de Prácticas y Pasantías (UNERMB · FASE III)</h1>
+            <div class="flex items-center space-x-3 bg-emerald text-white px-4 py-2 rounded-full shadow-md">
+                <span class="font-semibold">ENTREGA FINAL</span>
+                <span>04/12/2026</span>
+            </div>
+        </header>
+
+        <!-- Grid de paneles -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+            <!-- PANEL 3. P.U.V -->
+            <section class="bg-white p-7 rounded-2xl shadow-lg border-l-4 border-blue space-y-4">
+                <h2 class="text-2xl font-bold text-blue">3. P.U.V - Propuesta Única de Valor</h2>
+                <p class="text-gray-700 italic">"Automatización instantánea del dictamen de elegibilidad reglamentaria (UNERMB · FASE III), eliminando cuellos de botella administrativos..."</p>
+                <div class="space-y-2">
+                    <h4 class="font-semibold text-gray-800">Diferenciadores Clave:</h4>
+                    <ul class="list-disc list-inside text-gray-600 text-sm space-y-1">
+                        <li>Cero ambigüedad normativa</li>
+                        <li>Transparencia inmediata (Semáforo)</li>
+                        <li>Inteligencia operativa</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- PANEL 4. M.V.P v2.0 -->
+            <section class="bg-white p-7 rounded-2xl shadow-lg border-l-4 border-emerald space-y-4">
+                <div class="flex justify-between items-start">
+                    <h2 class="text-2xl font-bold text-emerald">4. M.V.P v2.0</h2>
+                    <span class="bg-gray-100 text-gray-500 text-xs px-2.5 py-1 rounded-full">Alcance Funcional</span>
+                </div>
+                <p class="text-gray-700">Aplicación web progresiva (SPA) para modernizar el proceso de admisión a FASE III.</p>
+                <div class="flex items-center space-x-5">
+                    <ul class="list-disc list-inside text-gray-600 text-sm space-y-1 flex-1">
+                        <li>Motor Reglamentario de 6 Reglas</li>
+                        <li>Semáforo de Cumplimiento en Tiempo Real</li>
+                        <li>Analítica Ejecutiva Dinámica</li>
+                        <li>Gestión CRUD y Auditoría (localStorage)</li>
+                    </ul>
+                    <!-- Simulación de Gráfico -->
+                    <div class="w-24 h-24 rounded-full border-8 border-emerald flex items-center justify-center text-3xl font-bold text-emerald">85%</div>
+                </div>
+            </section>
+
+            <!-- PANEL 5. SECCIONES DEL PERSONAL (ROLES) -->
+            <section class="bg-white p-7 rounded-2xl shadow-lg col-span-full space-y-6">
+                <h2 class="text-2xl font-bold text-navy">5. DESCRIPCIÓN FUNCIONAL DE LAS SECCIONES DEL PERSONAL (ROLES)</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Rol 1 -->
+                    <div class="bg-gray-50 p-5 rounded-xl border border-gray-200">
+                        <h4 class="font-semibold text-lg text-navy">Sección 1: Coordinación Académica y Analítica</h4>
+                        <p class="text-sm text-emerald mb-2">Monitoreo Global y Toma de Decisiones</p>
+                        <p class="text-gray-600 text-sm">Acceso a paneles (KPIs), tablero gráfico (dona/barras) y registro maestro de postulantes con exportación. Permite identificar cuellos de botella.</p>
+                    </div>
+                    <!-- Rol 2 -->
+                    <div class="bg-gray-50 p-5 rounded-xl border border-gray-200">
+                        <h4 class="font-semibold text-lg text-navy">Sección 2: Registro y Validación Estudiantil</h4>
+                        <p class="text-sm text-emerald mb-2">Taquilla / Admisión FASE III</p>
+                        <p class="text-gray-600 text-sm">Formulario de datos y controles interactivos para evaluar las 6 reglas de elegibilidad. Emite dictamen automático e inmediato (ELEGIBLE/NO ELEGIBLE) con semáforo de control en vivo.</p>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- Pie de página -->
+        <footer class="mt-10 text-center text-sm text-gray-500 py-5">
+            <p>FLUJO DE ENTREGA: Despliegue Vercel (<a href="https://ripas-dashboard.vercel.app" class="text-blue hover:underline">https://ripas-dashboard.vercel.app</a>) y generación de PDF Actas el 04/12/2026.</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
